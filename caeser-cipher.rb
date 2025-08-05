@@ -1,4 +1,4 @@
-def caeser-cipher(string, shift)
+def caeser_cipher(string, shift)
   result = []
   string = string.split("")
   string.each_char do |char|
@@ -12,7 +12,7 @@ def caeser-cipher(string, shift)
         result.push[ascii.chr]
       end
     elsif char =~ /[A-Z]/
-       ascii = char.ord
+      ascii = char.ord
       ascii += shift
       if ascii > 90
         ascii -= 26
